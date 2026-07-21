@@ -1,0 +1,108 @@
+{
+  "dashboardTitle": "Sales Analytics",
+
+  "summary": {
+    "type": "text",
+    "content": "Sales increased by 20% in Q3 compared to previous quarter"
+  },
+
+  "widgets": [
+
+    {
+      "id": "sales_chart",
+      "type": "bar_chart",
+      "title": "Monthly Sales",
+
+      "position": {
+        "x":0,
+        "y":0
+      },
+
+      "size":{
+        "width":6,
+        "height":4
+      },
+
+      "style":{
+        "theme":"dark",
+        "color":"blue"
+      },
+
+
+      "data":{
+
+        "xAxis":"month",
+
+        "yAxis":"revenue",
+
+        "dataset":[
+
+          {
+            "month":"Jan",
+            "revenue":10000
+          },
+
+          {
+            "month":"Feb",
+            "revenue":15000
+          },
+
+          {
+            "month":"Mar",
+            "revenue":12000
+          },
+
+          {
+            "month":"Apr",
+            "revenue":22000
+          },
+
+          {
+            "month":"May",
+            "revenue":18000
+          },
+
+          {
+            "month":"Jun",
+            "revenue":30000
+          }
+
+        ]
+      }
+    },
+
+
+    {
+      "id":"revenue_table",
+
+      "type":"table",
+
+      "title":"Top Customers",
+
+      "size":{
+        "width":5,
+        "height":3
+      },
+
+      "data":[
+
+        {
+          "customer":"ABC Ltd",
+          "revenue":50000
+        },
+
+        {
+          "customer":"XYZ Pvt Ltd",
+          "revenue":42000
+        },
+
+        {
+          "customer":"PQR Corp",
+          "revenue":30000
+        }
+
+      ]
+    }
+
+  ]
+}

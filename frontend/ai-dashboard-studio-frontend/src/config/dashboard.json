@@ -1,0 +1,15 @@
+{
+  "title": "Sample Dashboard",
+  "widgets": [
+    {
+      "id": 1,
+      "type": "kpi",
+      "title": "Revenue"
+    },
+    {
+      "id": 2,
+      "type": "bar",
+      "title": "Sales"
+    }
+  ]
+}

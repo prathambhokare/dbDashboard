@@ -1,0 +1,44 @@
+{
+  "widgets": [
+    {
+      "id": "widget-1",
+      "title": "Sales Overview",
+      "content": "Monthly revenue and conversion metrics.",
+      "w": 3,
+      "h": 4,
+      "static": false
+    },
+    {
+      "id": "widget-2",
+      "title": "Traffic Sources",
+      "content": "Top acquisition channels for the current quarter.",
+      "w": 3,
+      "h": 4,
+      "static": false
+    },
+    {
+      "id": "widget-3",
+      "title": "Server Health",
+      "content": "CPU, memory, and response time summary.",
+      "w": 3,
+      "h": 4,
+      "static": true
+    },
+    {
+      "id": "widget-4",
+      "title": "Alerts",
+      "content": "Open incidents and error counts.",
+      "w": 3,
+      "h": 4,
+      "static": false
+    },
+    {
+      "id": "widget-5",
+      "title": "User Feedback",
+      "content": "Recent reviews and NPS trends.",
+      "w": 3,
+      "h": 4,
+      "static": false
+    }
+  ]
+}
