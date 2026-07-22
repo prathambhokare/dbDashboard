@@ -1,0 +1,71 @@
+{
+  "dashboardName": "SaaS Health & Analytics",
+  "widgets": [
+    {
+      "id": "widget-saas-1",
+      "type": "stats",
+      "title": "SaaS Health KPIs",
+      "color": "sky",
+      "data": {
+        "metrics": [
+          { "label": "ARR", "value": "$1.2M" },
+          { "label": "Net Churn", "value": "1.2%" },
+          { "label": "ARPU", "value": "$89" }
+        ]
+      }
+    },
+    {
+      "id": "widget-saas-2",
+      "type": "chart",
+      "title": "Weekly Active Users (WAU)",
+      "color": "teal",
+      "data": {
+        "values": [3100, 3400, 3200, 4100, 4500, 4800]
+      }
+    },
+    {
+      "id": "widget-saas-3",
+      "type": "progress",
+      "title": "Server Infrastructure Load",
+      "color": "amber",
+      "data": {
+        "percent": 64,
+        "label": "AWS Usage"
+      }
+    },
+    {
+      "id": "widget-saas-4",
+      "type": "table",
+      "title": "High Value Subscriptions",
+      "color": "indigo",
+      "data": {
+        "columns": ["Customer", "Plan", "MRR"],
+        "rows": [
+          ["TechCorp Inc", "Enterprise", "$4,500"],
+          ["DataFlow AI", "Pro Plus", "$2,100"],
+          ["CloudScale", "Enterprise", "$6,000"]
+        ]
+      }
+    }
+  ],
+  "layouts": {
+    "lg": [
+      { "i": "widget-saas-1", "x": 0, "y": 0, "w": 6, "h": 4 },
+      { "i": "widget-saas-2", "x": 6, "y": 0, "w": 6, "h": 4 },
+      { "i": "widget-saas-3", "x": 0, "y": 4, "w": 6, "h": 4 },
+      { "i": "widget-saas-4", "x": 6, "y": 4, "w": 6, "h": 4 }
+    ],
+    "md": [
+      { "i": "widget-saas-1", "x": 0, "y": 0, "w": 5, "h": 4 },
+      { "i": "widget-saas-2", "x": 5, "y": 0, "w": 5, "h": 4 },
+      { "i": "widget-saas-3", "x": 0, "y": 4, "w": 5, "h": 4 },
+      { "i": "widget-saas-4", "x": 5, "y": 4, "w": 5, "h": 4 }
+    ],
+    "sm": [
+      { "i": "widget-saas-1", "x": 0, "y": 0, "w": 6, "h": 4 },
+      { "i": "widget-saas-2", "x": 0, "y": 4, "w": 6, "h": 4 },
+      { "i": "widget-saas-3", "x": 0, "y": 8, "w": 6, "h": 4 },
+      { "i": "widget-saas-4", "x": 0, "y": 12, "w": 6, "h": 4 }
+    ]
+  }
+}

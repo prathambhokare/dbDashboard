@@ -1,0 +1,105 @@
+/* Header Actions Layout */
+.widget-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Option 1 Popover Styles */
+.color-picker-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.color-picker-btn {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 0 1px #cbd5e1;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.color-picker-btn:hover {
+  transform: scale(1.15);
+}
+
+.color-popover {
+  position: absolute;
+  top: 24px;
+  right: 0;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 6px 8px;
+  display: flex;
+  gap: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  z-index: 50;
+}
+
+.color-swatch-item {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.color-swatch-item:hover {
+  transform: scale(1.25);
+}
+
+.color-swatch-item.active {
+  box-shadow: 0 0 0 2px #ffffff, 0 0 0 3px #6366f1;
+}
+
+/* Option 2 Inline Swatches Styling Fix */
+.color-swatches {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: #f1f5f9;
+  padding: 3px 6px;
+  border-radius: 12px;
+}
+
+.color-swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  opacity: 0.6;
+  transition: all 0.15s ease;
+}
+
+.color-swatch:hover {
+  opacity: 1;
+  transform: scale(1.2);
+}
+
+.color-swatch.active {
+  opacity: 1;
+  transform: scale(1.25);
+  box-shadow: 0 0 0 2px #ffffff, 0 0 0 3px rgba(0, 0, 0, 0.2);
+}
+
+.remove-btn {
+  background: transparent;
+  border: none;
+  color: #94a3b8;
+  font-size: 16px;
+  cursor: pointer;
+  line-height: 1;
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+
+.remove-btn:hover {
+  color: #ef4444;
+  background: rgba(239, 68, 68, 0.1);
+}
